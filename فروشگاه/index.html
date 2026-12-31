@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <title>PLAGO | فروشگاه لوازم دیجیتال</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="CSS/style.css">
+        <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    </head>
+
+    <body>
+        <header>
+            <h1>PLAGO Tech</h1>
+            <p>برای آن سوی افق<br><br>لوازم جانبی دیجیتال، اصل و با گارانتی</p>
+            <p class="hero-highlights">اصل و گارانتی‌دار &nbsp;·&nbsp; ارسال سریع &nbsp;·&nbsp; پرداخت امن</p>
+        </header>
+
+        <nav class="navbar">
+            <a href="#products">محصولات</a>
+            <a href="#about">درباره ما</a>
+            <a href="#services">خدمات</a>
+        </nav>
+
+        <div class="search-bar">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <input type="text" id="productSearch" placeholder="دنبال چی می‌گردی؟ (مثلاً: کیبورد، هدفون...)" onkeyup="filterProducts()">
+        </div>
+        <p id="noResults" class="no-results">کالای موردنظر پیدا نشد </p>
+
+        <div class="filter-bar">
+            <div class="filter-chips">
+                <button class="filter-chip active" data-category="all" onclick="filterByCategory('all', this)">همه</button>
+                <button class="filter-chip" data-category="keyboard-mouse" onclick="filterByCategory('keyboard-mouse', this)">کیبورد و ماوس</button>
+                <button class="filter-chip" data-category="headphones" onclick="filterByCategory('headphones', this)">هدفون و ایرپاد</button>
+                <button class="filter-chip" data-category="accessories" onclick="filterByCategory('accessories', this)">لوازم جانبی</button>
+            </div>
+            <select id="sortSelect" class="sort-select" onchange="sortProducts()">
+                <option value="" disabled selected>مرتب‌سازی بر اساس قیمت</option>
+                <option value="asc">ارزان‌ترین</option>
+                <option value="desc">گران‌ترین</option>
+            </select>
+        </div>
+
+        <main>
+               <section id="products" class="hot-deals-section">
+                <h2 class="hot-deals-title">پیشنهادهای شگفت‌انگیز امروز</h2>
+                <p class="hot-deals-subtitle">فرصت محدود، تا تمام نشده سفارش بده!</p>
+                <div class="products-grid">
+                    <article class="product-card hot-deal-card">
+                        <span class="discount-badge">٪۵۰ تخفیف</span>
+                        <img src="img/keyboard3.webp">
+                        <h3>کیبورد و ماوس بی سیم مافی مدل CANDY</h3>
+                        <p>طراحی زیبا و قابل حمل به همراه کلیدهای چند رسانه ای </p>
+                        <div class="product-price">
+                            <del class="old-price">5,000,000تومان</del>
+                            <ins class="new-price">2,490,000 تومان</ins>
+                        </div>
+                        <a href="cart.html">
+                            <button>افزودن به سبد خرید</button>
+                        </a>
+                    </article>
+
+                    <article class="product-card hot-deal-card">
+                        <span class="discount-badge">٪۳۳ تخفیف</span>
+                        <img src="img/keyboard.webp">
+                        <h3>كيبورد و ماوس بى سيم هيسكا مدل H-MK25</h3>
+                        <p>مناسب برای محیط های آرام</p>
+                        <div class="product-price">
+                            <del class="old-price">4,500,000تومان</del>
+                            <ins class="new-price">2,999,000 تومان</ins>
+                        </div>
+                        <a href="cart.html">
+                            <button>افزودن به سبد خرید</button>
+                        </a>
+                    </article>
+
+                    <article class="product-card hot-deal-card">
+                        <span class="discount-badge">٪۲۷ تخفیف</span>
+                        <img src="img/headphone.webp" alt="هدفون">
+                        <h3>هدست بلوتوثی اپل مدل AirPods Max 2024</h3>
+                        <p>مجهز به ميكروفون داخلى براى برقرارى تماس هاى صوتى.</p>
+                        <div class="product-price">
+                            <del class="old-price">5,205,700 تومان</del>
+                            <span class="price">3,805,500 تومان</span>
+                        </div>
+                        <a href="cart.html">
+                            <button>افزودن به سبد خرید</button>
+                        </a>
+                    </article>
+
+                    <article class="product-card hot-deal-card">
+                        <span class="discount-badge">٪۱۸ تخفیف</span>
+                        <img src="img/keyboard2.webp">
+                        <h3>کیبورد گیمینگ ردراگون مدل K552 Kumara</h3>
+                        <p>سوییچ مکانیکال قرمز، Tenkeyless، نورپردازی RGB</p>
+                        <div class="product-price">
+                            <del class="old-price">7,400,000تومان</del>
+                            <ins class="new-price">6,067,000 تومان</ins>
+                        </div>
+                        <a href="cart.html">
+                            <button>افزودن به سبد خرید</button>
+                        </a>
+                    </article>
+                </div>
+            </section>
+
+            <section>
+                <div class="category" data-category="keyboard-mouse">
+                    <h2 id="keyboard-mouse">کیبورد و ماوس</h2>
+                    <div class="products-grid">
+                        <article class="product-card">
+                            <img src="img/keyboard.webp">
+                            <h3>كيبورد و ماوس بى سيم هيسكا مدل H-MK25</h3>
+                            <p>مناسب برای محیط های آرام</p>
+
+                            <div class="product-price">
+                                <del class="old-price">4,500,000تومان</del>
+                                <ins class="new-price">2,999,000 تومان</ins>
+                            </div>
+
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/keyboard2.webp">
+                            <h3>کیبورد گیمینگ ردراگون مدل K552 Kumara</h3>
+                            <p> سوییچ مکانیکال قرمز، Tenkeyless، نورپردازی RGB، قابلیت Anti-Ghosting</p>
+
+                            <div class="product-price">
+                                <del class="old-price">7,400,000تومان</del>
+                                <ins class="new-price">6,067,000 تومان</ins>
+                            </div>
+
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/keyboard3.webp">
+                            <h3>کیبورد و ماوس بی سیم مافی مدل CANDY</h3>
+                            <p>طراحی زیبا و قابل حمل به همراه کلیدهای چند رسانه ای </p>
+
+                            <div class="product-price">
+                                <del class="old-price">5,000,000تومان</del>
+                                <ins class="new-price">2,490,000 تومان</ins>
+                            </div>
+
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/mouse2.webp">
+                            <h3>ماوس گیمینگ هیسکا مدل HX-MOG310</h3>
+                            <p>مجهز به حسگر اپتیکال</p>
+
+                            <div class="product-price">
+                                <ins class="new-price">1,700,000 تومان</ins>
+                            </div>
+
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/mouse.webp" alt="mouse">
+                            <h3>ماوس بى سيم كَرين لاين مدل Turtle</h3>
+                            <p>امکان اتصال همزمان به سه دستگاه مختلف</p>
+
+                            <div class="product-price">
+                                <span class="price">3,900,000 تومان</span>
+                            </div>
+
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="category" data-category="headphones">
+                    <h2 id="headphones">هدفون و ایرپاد</h2>
+                    <div class="products-grid">
+                        <article class="product-card">
+                            <img src="img/headphone2webp.webp" alt="هدفون">
+                            <h3>هدست بلوتوثى بودى مدل EP52B</h3>
+                            <p>نویز کنسلینگ فعال (ANC)، نویز کنسلینگ میکروفون (ENC)، قابلیت پخش صدای محیطی (Transparency)، درگاه شارژ USB Type-C، مقاوم در برابر رطوبت</p>
+                            <div class="product-price">
+                                <span class="price">4,990,000 تومان</span>
+                            </div>
+                                <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>
+                        </article>
+                        <article class="product-card">
+                            <img src="img/headphone.webp" alt="هدفون">
+                            <h3>هدست بلوتوثی اپل مدل AirPods Max 2024</h3>
+                            <p>مجهز به ميكروفون داخلى براى برقرارى تماس هاى صوتى.</p>
+                            <div class="product-price">
+                                <del class="old-price">5,205,700 تومان</del>
+                                <span class="price">3,805,500 تومان</span>
+                            </div>
+                                <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/headphone3.webp" alt="هدفون">
+                            <h3>هدست گیمینگ بی سیم استیل سریز مدل ARCTIS NOVA 7P GEN2</h3>
+                            <p>نویز کنسلینگ,USB Type-C</p>
+                            <div class="product-price">
+                                <span class="price">69,000,000 تومان</span>
+                            </div>
+                                <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/headphone4.webp" alt="هدفون">
+                            <h3>هدفون بلوتوثی گردنی انکر مدل SoundCore Life U2i</h3>
+                            <p>بدون قابلیت نویز کنسلینگ، درگاه شارژ USB Type-C، مقاوم در برابر رطوبت</p>
+                            <div class="product-price">
+                                <del class="old-price">2,250,000 تومان</del>
+                                <span class="price">2,200,000 تومان</span>
+                            </div>
+                                <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>
+                        </article>
+                    
+                        <article class="product-card">
+                            <img src="img/airpods.webp" alt="ایرپاد">
+                            <h3>ایرپاد ريولينك مدل 3 YUR</h3>
+                            <p>جنس نرم و مقاوم,ضد خش و اثر انگشت</p>
+
+                            <div class="product-price">
+                            <span class="price">1,699,990 تومان</span>
+                            </div>
+
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a> 
+                        </article>           
+                    </div>
+                </div>
+
+                <div class="category" data-category="accessories">
+                    <h2 id="accessories">لوازم جانبی</h2>
+                    <div class="products-grid">
+                        <article class="product-card">
+                            <img src="img/coolpad.webp" alt="کول پد">
+                            <h3>پايه خنک كننده هترون مدل HCP055</h3>
+                            <p>داراى 2 زاويه براى تنظيم ارتفاع</p>
+                            <div class="product-price">
+                            <span class="price">1,187,610 تومان</span>    
+                        </div>
+
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>            
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/coolpad2.webp" alt="کول پد">
+                            <h3>پايه خنک كننده لپ تاپ تسکو مدل 3145 GCLP</h3>
+                            <p>فن دوگانه,دارای قابلیت کنترل سرعت</p>
+                            
+                            <div class="product-price">    
+                                <span class="price">4,929,100 تومان</span>
+                            </div>
+
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>            
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/cover.webp" alt="کاور لپ تاپ">
+                            <h3>کاور لپ تاپ پِروین مدل LC-31 </h3>
+                            <p>مناسب برای لپ تاپ های 16 اینچی به همراه کیف لوازم جانبی</p>
+                            <div class="product-price">
+                            <span class="price">3,699,000 تومان</span>    
+                        </div>
+
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>            
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/coverkeyboard.webp" alt="کاور کیبورد">
+                            <h3>کاور کیبورد مدل Crystal Guard مناسب برای لپ تاپ لنوو LOQ</h3>
+                            <p>یک پوشش سبک و نازک برای محافظت از کیبورد لپ‌تاپ شما در برابر گرد و غبار، مایعات و فرسایش</p>
+                            <div class="product-price">
+                            <span class="price">750,000 تومان</span>    
+                        </div>
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>            
+                        </article>
+
+                        <article class="product-card">
+                            <img src="img/coverlen.webp" alt="کاور لنز">
+                            <h3>کاور لنز دوربین لپ تاپ رینیکا مدل LL03 بسته 3 عددی</h3>
+                            <p>داراى 2 زاويه براى تنظيم ارتفاع</p>
+                            <div class="product-price">
+                            <span class="price">129,000 تومان</span>    
+                        </div>
+                            <a href="cart.html">
+                                <button>افزودن به سبد خرید</button>
+                            </a>            
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+
+             <div class="about-page">
+ 
+        <section id="about" class="about-hero">
+            <h2>داستان ما</h2>
+            <p>
+                PLAGO از دل یک علاقه‌ی ساده متولد شد: اینکه لوازم جانبی دیجیتال با کیفیت،
+                اصل و با گارانتی واقعی، به‌دست همه برسه؛ بدون واسطه‌های غیرضروری و
+                بدون نگرانی از تقلبی بودن کالا. از یک فروشگاه کوچک شروع کردیم و امروز
+                به یکی از مقصدهای مورد اعتماد علاقه‌مندان به تجهیزات دیجیتال تبدیل شده‌ایم.
+            </p>
+        </section>
+ 
+        <section class="about-stats">
+            <div class="stat-card">
+                <span class="stat-number">+۵۰۰۰</span>
+                <span class="stat-label">مشتری راضی</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">+۲۰۰</span>
+                <span class="stat-label">محصول متنوع</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">۱۸</span>
+                <span class="stat-label">ماه گارانتی</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">۲۴/۷</span>
+                <span class="stat-label">پشتیبانی آنلاین</span>
+            </div>
+        </section>
+ 
+        <section id="services" class="about-values">
+            <h2>چرا PLAGO؟</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>اصالت کالا</h3>
+                    <p>تمام محصولات ما ۱۰۰٪ اصل و همراه با ضمانت اصالت هستند.</p>
+                </div>
+                <div class="value-card">
+                    <h3>ارسال سریع</h3>
+                    <p>سفارش‌ها در کوتاه‌ترین زمان ممکن بسته‌بندی و ارسال می‌شوند.</p>
+                </div>
+                <div class="value-card">
+                    <h3>گارانتی معتبر</h3>
+                    <p>پشتیبانی و گارانتی واقعی برای اطمینان خاطر شما در خرید.</p>
+                </div>
+                <div class="value-card">
+                    <h3>پشتیبانی همیشگی</h3>
+                    <p>تیم پشتیبانی ما همیشه آماده پاسخ‌گویی به سوالات شماست.</p>
+                </div>
+            </div>
+        </section>
+ 
+        <section class="about-cta">
+            <h2>آماده‌ای خرید کنی؟</h2>
+            <p>محصولات متنوع و باکیفیت PLAGO رو ببین و همین حالا سفارش بده.</p>
+            <a href="index.html"><button class="checkout-btn">مشاهده فروشگاه</button></a>
+        </section>
+ 
+             </div>
+        </main>
+
+        <footer>
+            <p class="footer-brand">PLAGO Tech</p>
+            <address>
+                آدرس فروشگاه:<br>
+                شنبه تا پنج‌شنبه، ۱۰ صبح تا ۹ شب<br>
+                0918*******<br> 
+                اینستاگرام: @plagotech
+            </address>
+        </footer>
+
+        <script>
+            function filterProducts() {
+                const query = document.getElementById('productSearch').value.trim().toLowerCase();
+                const cards = document.querySelectorAll('.product-card');
+                let visibleCount = 0;
+
+                cards.forEach(card => {
+                    const title = card.querySelector('h3').textContent.toLowerCase();
+                    const match = title.includes(query);
+                    card.style.display = match ? '' : 'none';
+                    if (match) visibleCount++;
+                });
+
+                document.getElementById('noResults').style.display = visibleCount === 0 ? 'block' : 'none';
+            }
+
+            function filterByCategory(category, btn) {
+                document.querySelectorAll('.filter-chip').forEach(chip => chip.classList.remove('active'));
+                btn.classList.add('active');
+
+                document.querySelectorAll('.category').forEach(section => {
+                    section.style.display = (category === 'all' || section.dataset.category === category) ? '' : 'none';
+                });
+            }
+
+            function getCardPrice(card) {
+                const priceEl = card.querySelector('.new-price, .price');
+                if (!priceEl) return 0;
+                return parseInt(priceEl.textContent.replace(/[^0-9]/g, ''), 10) || 0;
+            }
+
+            function sortProducts() {
+                const order = document.getElementById('sortSelect').value;
+                if (!order) return;
+
+                document.querySelectorAll('.products-grid').forEach(grid => {
+                    const cards = Array.from(grid.querySelectorAll('.product-card'));
+                    cards.sort((a, b) => {
+                        const pa = getCardPrice(a), pb = getCardPrice(b);
+                        return order === 'asc' ? pa - pb : pb - pa;
+                    });
+                    cards.forEach(card => grid.appendChild(card));
+                });
+            }
+        </script>
+    </body>
+</html>
